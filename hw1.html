@@ -189,16 +189,17 @@ ul.ck li:after{content:"";position:absolute;left:9px;top:13px;width:6px;height:1
 .rc .dr{width:70px;height:70px;margin:0 auto 6px}
 .rc .w{overflow-wrap:anywhere;line-height:1.15}
 .rc .sp{overflow-wrap:anywhere;letter-spacing:.06em}
+header{position:relative}.home{position:absolute;left:18px;top:50%;transform:translateY(-50%);font-weight:800;font-size:14px;color:var(--rose2);text-decoration:none;background:var(--blush);padding:7px 14px;border-radius:99px}
 .step{display:none!important}nav,.bar{display:none!important}
-.hwp .opt{display:flex;align-items:center;justify-content:center;min-height:104px}.hwp .opt svg{width:84px;height:84px}
+.hwp .opt{display:flex;align-items:center;justify-content:center;min-height:64px}.hwp .opt svg{width:84px;height:84px}
 .hwl{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px}
 .hpl{border:2px solid var(--line,#eadff0);background:#fff;border-radius:18px;padding:10px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:20px}
 .hpl svg{width:78px;height:78px}.hpl:active{transform:scale(.96)}
-.hwp .qo{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}.hwp .opt{min-width:120px}
+.hwp .qo{display:flex;flex-direction:column;gap:12px}.hwp .opt{min-width:120px}.ho{font-weight:800;font-size:24px;text-align:left}.ho small{display:block;font-weight:600;font-size:14px;color:var(--muted);margin-top:2px}
 </style><link rel="stylesheet" href="themes.css"><script>try{const d=document.documentElement;d.dataset.theme=localStorage.getItem('an_theme')||'rose'}catch(e){}addEventListener('message',e=>{const m=e.data||{};if(m.theme)document.documentElement.dataset.theme=m.theme})</script></head><body>
 <svg width="0" height="0" style="position:absolute"><filter id="sk"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter></svg>
 
-<header><div class="logo">Russian · Homework 1</div></header>
+<header><div class="logo">Russian · Homework 1</div><a class="home" href="index.html">← Menu</a></header>
 <nav id="nav"></nav>
 <div class="bar"><i id="bar"></i></div>
 
@@ -258,7 +259,7 @@ ul.ck li:after{content:"";position:absolute;left:9px;top:13px;width:6px;height:1
    <li><i>13</i><b>Talk about you</b>: name, where you're from, your work, languages</li>
    <li><i>5</i><b>Wrap-up</b> and homework</li>
   </ul>
-  <p class="sub" style="margin:12px 0 0">There is extra material here (countries, useful phrases, business words to read). If we don't finish it today, it is your homework and our next class.</p>
+  <p class="sub" style="margin:12px 0 0">If we don't finish it today, it is your homework and our next class.</p>
  </div>
  <div class="foot"><span></span><button class="btn" data-go="2">Start the alphabet →</button></div>
 </section>
@@ -316,7 +317,7 @@ ul.ck li:after{content:"";position:absolute;left:9px;top:13px;width:6px;height:1
 <!-- 6 -->
 <section class="step" id="s4">
  <h2>Hello!</h2>
- <p class="sub">Four short phrases. Tap a card to hear it.</p>
+ <p class="sub">Short phrases. Tap a card to hear it.</p>
  <div class="legend"><span class="tag b">Tap any card to hear it</span></div>
  <div id="greet" class="pcs"></div>
 
@@ -332,8 +333,7 @@ ul.ck li:after{content:"";position:absolute;left:9px;top:13px;width:6px;height:1
  <p class="sub">One phrase, one picture. We take our time with each card.</p>
  <div class="legend"><span class="tag b">Tap any card to hear it</span></div>
  <div id="intro" class="pcs"></div>
- <div class="card lav" style="margin-top:22px"><h3>The logic: ты and я with a verb</h3><p style="margin:0">A question with <b>ты</b> ends in <b>-шь</b>: ты рабо'тае<b>шь</b>, ты у'чи<b>шь</b>ся, ты говори'<b>шь</b>. Your answer with <b>я</b> ends in <b>-ю</b> or <b>-у</b>: я рабо'та<b>ю</b>, я уч<b>у'</b>сь, я говор<b>ю'</b>. Say the question, then answer it about yourself.</p></div>
- <h2 style="margin-top:28px">Answer game</h2>
+  <h2 style="margin-top:28px">Answer game</h2>
  <div class="quiz" id="tq"></div>
 
  <h2 style="margin-top:28px">Mini dialogues</h2>
@@ -359,10 +359,11 @@ ul.ck li:after{content:"";position:absolute;left:9px;top:13px;width:6px;height:1
  <div class="card lav" style="margin-top:22px"><h3>The logic: нет and не</h3><p style="margin:0"><b>Нет</b> = no. It is a whole answer by itself. <b>Не</b> = not. It never stands alone, it sits before the word: я <b>не</b> понимаю, я <b>не</b> из Таиланда.</p></div>
  <h2 style="margin-top:28px">Yes or no?</h2>
  <div class="quiz" id="nq"></div>
- <div class="foot"><button class="btn ghost" data-go="5">← Back</button><button class="btn" data-go="7">Countries →</button></div>
+ <div class="foot"><button class="btn ghost" data-go="5">← Back</button><button class="btn" data-go="7">Finish →</button></div>
 </section>
 
-<section class="step" id="s7">
+<div id="unused" hidden><!--U-->
+<section class="xs" id="x7">
  <h2>Countries and cities</h2>
  <p class="sub">Where are you from? Where do you live? Find your country!</p>
  <div class="note"><b>The ending changes.</b> Russia is <b>Росси'я</b>, but "from Russia" is <b>из Росси'и</b> and "in Russia" is <b>в Росси'и</b>. Don't worry about the rule today. Just copy the pattern: <b>Я из …</b> and <b>Я живу' в …</b></div>
@@ -380,7 +381,7 @@ ul.ck li:after{content:"";position:absolute;left:9px;top:13px;width:6px;height:1
 </section>
 
 <!-- 9 -->
-<section class="step" id="s8">
+<section class="xs" id="x8">
  <h2>Useful phrases</h2>
  <p class="sub">Phrases that save you in a real conversation.</p>
  <div class="legend"><span class="tag b">Tap any card to hear it</span></div>
@@ -391,7 +392,7 @@ ul.ck li:after{content:"";position:absolute;left:9px;top:13px;width:6px;height:1
 </section>
 
 <!-- 10 -->
-<section class="step" id="s9">
+<section class="xs" id="x9">
  <h2>Read real words</h2>
  <p class="sub">Sound it out letter by letter. Tap a card to see the meaning.</p>
  <div class="rg" id="rg"></div>
@@ -401,7 +402,8 @@ ul.ck li:after{content:"";position:absolute;left:9px;top:13px;width:6px;height:1
 </section>
 
 <!-- 11 -->
-<section class="step" id="s10">
+<!--/U--></div>
+<section class="step" id="s7">
  <div class="card hero" style="background:linear-gradient(135deg,var(--mint),var(--lav))">
   <div class="av dr" id="avatar2" style="background:#fff"></div>
   <div><h1>Молоде'ц!</h1><p style="font-size:19px;margin:0"><b>Great job!</b></p></div>
@@ -414,9 +416,8 @@ ul.ck li:after{content:"";position:absolute;left:9px;top:13px;width:6px;height:1
    <li>Привет · Как дела? · Хорошо · Нормально · Плохо · Пока</li>
    <li>Как тебя зовут? · Меня зовут Нан · Очень приятно · Мне тоже</li>
    <li>Ты откуда? · Я из Мьянмы · Где ты живёшь? · Я живу в Бангкоке</li>
-   <li>Я стоматолог · Я работаю · Я учусь · Я говорю по-…</li>
+   <li>Я стоматолог · Я не стоматолог · Нет · Да</li>
    <li>Спасибо · Пожалуйста · Я не понимаю</li>
-   <li>Business words you can already read: бизнес, банк, офис, компания</li>
   </ul>
  </div>
  <div class="card lav">
@@ -432,19 +433,17 @@ ul.ck li:after{content:"";position:absolute;left:9px;top:13px;width:6px;height:1
   </ol>
  </div>
  <p style="text-align:center;font-size:28px" class="hand">Спаси'бо! Пока'! <span class="heart" id="hrt"></span></p>
- <div class="foot"><button class="btn ghost" data-go="9">← Back</button><button class="btn" data-go="1">Start again ↺</button></div>
+ <div class="foot"><button class="btn ghost" data-go="6">← Back</button><button class="btn" data-go="1">Start again ↺</button></div>
 </section>
 <section class="hwp" id="hw">
  <h2>Homework 1 · Listen</h2>
- <p class="sub">No reading needed. Tap ▶, listen, then tap the picture.</p>
+ <p class="sub">Tap ▶, listen, then choose what you heard. Do it a few times.</p>
  <div class="card"><h3>1. Listen and look</h3><p style="margin-top:0">Tap each picture to hear it. Do it a few times.</p><div id="hwl" class="hwl"></div></div>
- <h2 style="margin-top:28px">2. Hear it, tap the picture</h2>
+ <h2 style="margin-top:28px">2. Hear it, choose the phrase</h2>
  <div class="quiz" id="hq1"></div>
  <h2 style="margin-top:28px">3. Normal sentence or «не»?</h2>
  <p class="sub">Green tick: a normal sentence. Red cross: you hear <b>не</b> (not).</p>
  <div class="quiz" id="hq2"></div>
- <h2 style="margin-top:28px">4. Which country?</h2>
- <div class="quiz" id="hq3"></div>
  <div class="card lav" style="margin-top:28px"><p style="margin:0">All done? Great work, Nan! See you in our next class!</p></div>
 </section>
 </main>
@@ -589,7 +588,7 @@ moods.innerHTML=[["Хорошо'",'kha-ra-SHO','good',FACE('#FBE98A','<path d="M
 
 const DLS=[
 [['A',"Приве'т!"],['Y',"Приве'т!"],['A',"Как дела'?"],['Y',"Хорошо'."],['A',"Меня' зову'т Арте'мий. А как тебя' зову'т?"],['Y',"Меня' зову'т Нан."],['A',"О'чень прия'тно! Ты отку'да?"],['Y',"Я из Мья'нмы. Мне то'же о'чень прия'тно."],['A',"Где ты живёшь?"],['Y',"Я живу' в Бангко'ке."],['A',"Пока'!"],['Y',"Пока'!"]],
-[['A',"Ты стомато'лог?"],['Y',"Да, я стомато'лог."],['A',"Ты рабо'таешь?"],['Y',"Да, я рабо'таю."],['A',"Ты говори'шь по-бирма'нски?"],['Y',"Да, я говорю' по-бирма'нски."],['A',"Ты говори'шь по-кита'йски?"],['Y',"Да, я говорю' по-кита'йски."],['A',"Спаси'бо!"],['Y',"Пожа'луйста!"]],
+[['A',"Ты стомато'лог?"],['Y',"Да, я стомато'лог."],['A',"Ты из Мья'нмы?"],['Y',"Да, я из Мья'нмы."],['A',"Ты живёшь в Бангко'ке?"],['Y',"Да, я живу' в Бангко'ке."],['A',"Спаси'бо!"],['Y',"Пожа'луйста!"]],
 [['An',"Приве'т, Марк!"],['Ma',"Приве'т, А'нна! Как дела'?"],['An',"Хорошо'. Мне то'же о'чень прия'тно!"],['Ma',"Анна, э'то Ви'ктор."],['An',"О'чень прия'тно, Ви'ктор! Ты отку'да?"],['Vi',"Я из Герма'нии."],['An',"А я из Росси'и. Я живу' в Москве'."],['Vi',"Пока'!"]]
 ];
 const WHO={A:'Артемий',Y:'You',An:'Анна',Ma:'Марк',Vi:'Виктор'};
@@ -690,6 +689,9 @@ greet.innerHTML=[
 ].join('');
 greet2.innerHTML=[
  PC(PI.heart,[["Спаси'бо!",'spa-SEE-ba']],'Thank you!','Use it all the time, it makes people smile.'),
+ PC(PI.gift,[["Пожа'луйста.",'pa-ZHAL-sta']],"Please. · You're welcome.",'One word, two meanings: please, and the answer to Спасибо.'),
+ PC(PI.yes,[["Да.",'da']],'Yes.','Short and easy.'),
+ PC(PI.no,[["Нет.",'nyet']],'No.','Short and easy.'),
  PC(PI.bye,[["Пока'!",'pa-KA']],'Bye!','The friendly goodbye. Short and easy.')
 ].join('');
 intro.innerHTML=[
@@ -698,11 +700,6 @@ intro.innerHTML=[
  PC(FL.mm,[["Ты отку'да?",'ty at-KOO-da','q'],["Я из Мья'нмы.",'ya eez MYAN-my']],'Where are you from? · I am from Myanmar.','Я из + country. The end of the country changes a little: Мьянма → из Мьянмы.'),
  PC(PI.house,[["Где ты живёшь?",'gdye ty zhee-VYOSH','q'],["Я живу' в Бангко'ке.",'ya zhee-VOO v ban-KOK-ye']],'Where do you live? · I live in Bangkok.','в + place, and the end changes: Бангкок → в Бангкоке.'),
  PC(PI.tooth,[["Ты стомато'лог?",'ty sta-ma-TO-lok','q'],["Да, я стомато'лог.",'da, ya sta-ma-TO-lok']],'Are you a dentist? · Yes, I am a dentist.','стоматолог is the same for a woman and a man.'),
- PC(PI.work,[["Ты рабо'таешь?",'ty ra-BO-ta-yesh','q'],["Да, я рабо'таю.",'da, ya ra-BO-ta-yu']],'Do you work? · Yes, I work.','ты работаешь, я работаю: the end changes with ты and я.'),
- PC(PI.study,[["Ты у'чишься?",'ty OO-cheesh-sya','q'],["Да, я учу'сь.",'da, ya oo-CHOOS']],'Do you study? · Yes, I study.','You study for your MBA. Ты учишься, я учусь.'),
- PC(FL.mm,[["Ты говори'шь по-бирма'нски?",'ty ga-va-REESH pa-beer-MAN-skee','q'],["Да, я говорю' по-бирма'нски.",'da, ya ga-va-RYU pa-beer-MAN-skee']],'Do you speak Burmese? · Yes, I speak Burmese.','Говорю = I speak, говоришь = you speak. по-… + the language.'),
- PC(FL.cn,[["Ты говори'шь по-кита'йски?",'ty ga-va-REESH pa-kee-TAI-skee','q'],["Да, я говорю' по-кита'йски.",'da, ya ga-va-RYU pa-kee-TAI-skee']],'Do you speak Chinese? · Yes, I speak Chinese.','The same pattern: по-китайски.'),
- PC(FL.gb,[["Ты говори'шь по-англи'йски?",'ty ga-va-REESH pa-an-GLEE-skee','q'],["Да, я говорю' по-англи'йски.",'da, ya ga-va-RYU pa-an-GLEE-skee']],'Do you speak English? · Yes, I speak English.','And again: по-английски.')
 ].join('');
 phr.innerHTML=[
  PC(PI.heart,[["Спаси'бо!",'spa-SEE-ba']],'Thank you!','Use it all the time, it makes people smile.'),
@@ -733,13 +730,10 @@ const NQ=[
 Quiz(nq,NQ,5,r=>({p:`<div class="bigq w" style="font-size:28px">${S(r[1])}</div><div class="q2">${r[0]} Answer for yourself:</div>`,ok:S(r[2]),bad:[S(r[3]),S(r[4])]}));
 const QA=[
 ['Are you a dentist?',["Ты стомато'лог?"],["Да, я стомато'лог."]],
-['Do you work?',["Ты рабо'таешь?"],["Да, я рабо'таю."]],
-['Do you study?',["Ты у'чишься?"],["Да, я учу'сь."]],
-['Do you speak English?',["Ты говори'шь по-англи'йски?"],["Да, я говорю' по-англи'йски."]],
-['Do you speak Chinese?',["Ты говори'шь по-кита'йски?"],["Да, я говорю' по-кита'йски."]],
-['Do you speak Burmese?',["Ты говори'шь по-бирма'нски?"],["Да, я говорю' по-бирма'нски."]]
+['Do you live in Bangkok?',["Ты живёшь в Бангко'ке?"],["Да, я живу' в Бангко'ке."]],
+['Are you from Myanmar?',["Ты из Мья'нмы?"],["Да, я из Мья'нмы."]]
 ];
-Quiz(tq,QA,6,r=>({p:`<div class="bigq w" style="font-size:28px">${S(r[1][0])}</div><div class="q2">${r[0]} Answer for yourself:</div>`,ok:S(r[2][0]),bad:shuffle(QA.filter(x=>x!==r)).slice(0,2).map(x=>S(x[2][0]))}));
+Quiz(tq,QA,3,r=>({p:`<div class="bigq w" style="font-size:28px">${S(r[1][0])}</div><div class="q2">${r[0]} Answer for yourself:</div>`,ok:S(r[2][0]),bad:shuffle(QA.filter(x=>x!==r)).slice(0,2).map(x=>S(x[2][0]))}));
 
 /* builder */
 const opt=CT.map((c,i)=>`<option value="${i}">${S(c[1])} · ${c[5]}</option>`).join('');
@@ -793,17 +787,18 @@ const hl=t=>{t=S(t);setTimeout(()=>say(t),250);return `<div style="text-align:ce
 const HW1=[["Приве'т!",'wave'],["Пока'!",'bye'],["Спаси'бо!",'heart'],["Да.",'yes'],["Нет.",'no'],["Я не понима'ю.",'conf'],["Меня' зову'т Нан.",'tag'],["Я живу' в Бангко'ке.",'house'],["Я стомато'лог.",'tooth']];
 hwl.innerHTML=HW1.map(x=>`<button class="hpl" data-t="${S(x[0])}">${PI[x[1]]}<b>▶</b></button>`).join('');
 hwl.onclick=e=>{const b=e.target.closest('.hpl');if(b)say(b.dataset.t)};
-Quiz(hq1,HW1,8,r=>({p:hl(r[0]),ok:hp(r[1]),bad:shuffle(HW1.filter(x=>x[1]!==r[1])).slice(0,2).map(x=>hp(x[1]))}));
+const EN={"Я стомато'лог.":"I am a dentist.","Я не стомато'лог.":"I am not a dentist.","Ты стомато'лог?":"Are you a dentist?","Я из Мья'нмы.":"I am from Myanmar.","Я не из Мья'нмы.":"I am not from Myanmar.","Ты из Мья'нмы?":"Are you from Myanmar?","Я живу' в Бангко'ке.":"I live in Bangkok.","Я не живу' в Бангко'ке.":"I don't live in Bangkok.","Ты живёшь в Бангко'ке?":"Do you live in Bangkok?","Приве'т!":"Hi!","Пока'!":"Bye!","Спаси'бо!":"Thank you!","Да.":"Yes.","Нет.":"No.","Меня' зову'т Нан.":"My name is Nan.","Как тебя' зову'т?":"What's your name?","О'чень прия'тно!":"Nice to meet you!"};
+const ho=t=>`<div class="ho">${S(t)}<small>${EN[t]}</small></div>`;
+const HWC=[];
+[["Я стомато'лог.","Я не стомато'лог.","Ты стомато'лог?"],["Я из Мья'нмы.","Я не из Мья'нмы.","Ты из Мья'нмы?"],["Я живу' в Бангко'ке.","Я не живу' в Бангко'ке.","Ты живёшь в Бангко'ке?"],["Приве'т!","Пока'!","Спаси'бо!"],["Меня' зову'т Нан.","Как тебя' зову'т?","О'чень прия'тно!"],["Да.","Нет.","Пока'!"]].forEach(g=>g.forEach((x,i)=>HWC.push([x,...g.filter((_,k)=>k!=i)])));
+Quiz(hq1,HWC,12,r=>({p:hl(r[0]),ok:ho(r[0]),bad:[ho(r[1]),ho(r[2])]}));
 const HW2=[["Я понима'ю.",'yes'],["Я не понима'ю.",'no'],["Я стомато'лог.",'yes'],["Я не стомато'лог.",'no'],["Я живу' в Бангко'ке.",'yes'],["Я не живу' в Бангко'ке.",'no'],["Я из Мья'нмы.",'yes'],["Я не из Мья'нмы.",'no']];
 Quiz(hq2,HW2,6,r=>({p:hl(r[0]),ok:hp(r[1]),bad:[hp(r[1]=='yes'?'no':'yes')]}));
-const HW3=[["Мья'нма",'mm'],["Таила'нд",'th'],["Росси'я",'ru']];
-const hf=k=>`<span class="hpp">${FL[k]}</span>`;
-Quiz(hq3,HW3,3,r=>({p:hl(r[0]),ok:hf(r[1]),bad:HW3.filter(x=>x[1]!==r[1]).map(x=>hf(x[1]))}));
 
 /* nav */
-const NV=['Hello','Alphabet','Я · ты','Привет','About you','Not · не','Countries','Phrases','Reading','Done'];
+const NV=['Hello','Alphabet','Я · ты','Привет','About you','Not · не','Done'];
 nav.innerHTML=NV.map((t,i)=>`<button class="pill ${i?'':'on'}" data-go="${i+1}"><b>${i+1}</b>${t}</button>`).join('');
-function go(n){document.querySelectorAll('.step').forEach((s,i)=>s.classList.toggle('on',i+1==n));document.querySelectorAll('.pill').forEach((p,i)=>p.classList.toggle('on',i+1==n));bar.style.width=(n/10*100)+'%';window.scrollTo({top:0,behavior:'smooth'})}
+function go(n){document.querySelectorAll('.step').forEach((s,i)=>s.classList.toggle('on',i+1==n));document.querySelectorAll('.pill').forEach((p,i)=>p.classList.toggle('on',i+1==n));bar.style.width=(n/7*100)+'%';window.scrollTo({top:0,behavior:'smooth'})}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(+b.dataset.go)});
 </script>
 </body></html>
